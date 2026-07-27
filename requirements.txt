@@ -1,0 +1,4 @@
+# For the DuckDB templates (duckdb_user_auth.py / duckdb_sp_auth.py).
+# The Spark templates pull their Iceberg jars via `spark-submit --packages` (see README).
+# Service-principal auth uses only the Python standard library — no extra deps.
+duckdb>=1.5,<2
